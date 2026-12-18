@@ -1,11 +1,5 @@
-Final Project/
-Mid-term Project/
-rag_assistant/
 .env
 *.env
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
-~$*~$*
-~$*
-*.pptx*.md
